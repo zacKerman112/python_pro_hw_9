@@ -1,7 +1,7 @@
 import re
 
 
-def date_reverse(text: str):
+def date_reverse(text: str) -> str:
     """date reversing function"""
     pattern = r"(\d{2})/(\d{2})/(\d{4})"
     replacement = r"\3-\2-\1"
